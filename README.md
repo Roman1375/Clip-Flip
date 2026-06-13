@@ -2,6 +2,8 @@
 
 Record your screen, upload, and share videos with auto-generated transcripts. Built on the Next.js App Router with Supabase Storage and a Postgres metadata layer.
 
+<img width="956" height="717" alt="image" src="https://github.com/user-attachments/assets/58d08a58-06b0-48aa-bfc5-645d1fe7df53" />
+
 ## Tech Stack
 
 - **Framework** — Next.js 15 (App Router, Turbopack) · React 19 · TypeScript
