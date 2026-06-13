@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1781258886335,
+      "tag": "0000_bumpy_katie_power",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1781353667028,
+      "tag": "0001_add_video_tags",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1781368041054,
+      "tag": "0002_add_video_transcript",
+      "breakpoints": true
+    }
+  ]
+}

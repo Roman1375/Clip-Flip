@@ -1,0 +1,125 @@
+{
+  "language": {
+    "label": "Language"
+  },
+  "nav": {
+    "profile": "Profile",
+    "logout": "Log out"
+  },
+  "auth": {
+    "signInTitle": "Sign in to your account",
+    "signUpTitle": "Create a new account",
+    "name": "Name",
+    "namePlaceholder": "Enter your name",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "signInButton": "Sign in",
+    "signUpButton": "Sign up",
+    "loading": "Loading...",
+    "continueWithGoogle": "Continue with Google",
+    "or": "or",
+    "noAccountPrompt": "Don't have an account yet? ",
+    "haveAccountPrompt": "Already have an account? ",
+    "switchToSignUp": "Create account",
+    "switchToSignIn": "Sign in",
+    "genericError": "Something went wrong. Please try again."
+  },
+  "upload": {
+    "title": "Upload a video",
+    "titleLabel": "Title",
+    "titlePlaceholder": "Enter a clear and concise video title",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Briefly describe what this video is about",
+    "tagsLabel": "Tags",
+    "tagsPlaceholder": "Comma-separated, e.g. react, tutorial, demo",
+    "videoLabel": "Video",
+    "thumbnailLabel": "Thumbnail",
+    "visibilityLabel": "Visibility",
+    "visibilityPublic": "Public",
+    "visibilityPrivate": "Private",
+    "submit": "Upload Video",
+    "submitting": "Uploading...",
+    "clickToUpload": "Click to upload",
+    "fileTooLarge": "File exceeds the maximum size of {size} MB.",
+    "errorRequiredFiles": "Please upload video and thumbnail files.",
+    "errorRequiredFields": "Please fill in all required fields.",
+    "errorVideoUpload": "Failed to upload video: {message}",
+    "errorThumbUpload": "Failed to upload thumbnail: {message}",
+    "errorGeneric": "An error occurred during upload."
+  },
+  "record": {
+    "button": "Record a video",
+    "heading": "Screen Recording",
+    "close": "Close",
+    "recording": "Recording in progress...",
+    "prompt": "Click record to start capturing your screen",
+    "start": "Record",
+    "stop": "Stop Recording",
+    "again": "Record Again",
+    "continue": "Continue to Upload"
+  },
+  "video": {
+    "transcriptTab": "transcript",
+    "metadataTab": "metadata",
+    "generatingTranscript": "Generating transcript…",
+    "noTranscriptTitle": "No transcript available",
+    "noTranscriptDescription": "This video doesn't include any transcribed content.",
+    "noAudioTitle": "No audio to transcribe",
+    "noAudioDescription": "This video has no spoken audio, so there's no transcript.",
+    "metaTitle": "Video title",
+    "metaDescription": "Video description",
+    "metaTags": "Video tags",
+    "metaId": "Video id",
+    "metaUrl": "Video url",
+    "jumpTo": "Jump to {time}",
+    "searchTag": "Search for \"{tag}\""
+  },
+  "common": {
+    "public": "Public",
+    "private": "Private",
+    "guest": "Guest"
+  },
+  "browse": {
+    "publicLibrary": "Public Library",
+    "allVideos": "All Videos",
+    "searchPlaceholder": "Search by title or tags...",
+    "uploadVideo": "Upload a video",
+    "filters": {
+      "mostViewed": "Most Viewed",
+      "mostRecent": "Most Recent",
+      "oldestFirst": "Oldest First",
+      "leastViewed": "Least Viewed"
+    },
+    "emptyVideosTitle": "No Videos Found",
+    "emptyVideosDescription": "Try adjusting your search.",
+    "emptyUserVideosTitle": "No Videos Available Yet",
+    "emptyUserVideosDescription": "Videos will show up here once they're uploaded."
+  },
+  "videoCard": {
+    "minutes": "{count} min"
+  },
+  "videoDetail": {
+    "deleteVideo": "Delete video",
+    "deleting": "Deleting...",
+    "updating": "Updating...",
+    "copyLink": "Copy link"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred. Please try again.",
+    "retry": "Try again"
+  },
+  "profile": {
+    "changeAvatar": "Change profile photo",
+    "uploading": "Uploading…",
+    "avatarInvalidType": "Please choose an image file.",
+    "avatarTooLarge": "Image must be 5 MB or smaller.",
+    "avatarError": "Couldn't update your photo. Please try again."
+  }
+}

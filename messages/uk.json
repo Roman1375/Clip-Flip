@@ -1,0 +1,125 @@
+{
+  "language": {
+    "label": "Мова"
+  },
+  "nav": {
+    "profile": "Профіль",
+    "logout": "Вийти"
+  },
+  "auth": {
+    "signInTitle": "Увійдіть до свого акаунту",
+    "signUpTitle": "Створіть новий акаунт",
+    "name": "Ім'я",
+    "namePlaceholder": "Введіть ваше ім'я",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Пароль",
+    "passwordPlaceholder": "••••••••",
+    "signInButton": "Увійти",
+    "signUpButton": "Зареєструватися",
+    "loading": "Завантаження...",
+    "continueWithGoogle": "Продовжити з Google",
+    "or": "або",
+    "noAccountPrompt": "Ще не зареєстровані? ",
+    "haveAccountPrompt": "Вже маєте акаунт? ",
+    "switchToSignUp": "Створити акаунт",
+    "switchToSignIn": "Увійти",
+    "genericError": "Щось пішло не так. Спробуйте ще раз."
+  },
+  "upload": {
+    "title": "Завантажити відео",
+    "titleLabel": "Назва",
+    "titlePlaceholder": "Введіть чітку та лаконічну назву відео",
+    "descriptionLabel": "Опис",
+    "descriptionPlaceholder": "Коротко опишіть, про що це відео",
+    "tagsLabel": "Теги",
+    "tagsPlaceholder": "Через кому, напр. react, туторіал, демо",
+    "videoLabel": "Відео",
+    "thumbnailLabel": "Обкладинка",
+    "visibilityLabel": "Видимість",
+    "visibilityPublic": "Публічне",
+    "visibilityPrivate": "Приватне",
+    "submit": "Завантажити відео",
+    "submitting": "Завантаження...",
+    "clickToUpload": "Натисніть, щоб завантажити",
+    "fileTooLarge": "Файл перевищує максимальний розмір {size} МБ.",
+    "errorRequiredFiles": "Будь ласка, завантажте відео та обкладинку.",
+    "errorRequiredFields": "Будь ласка, заповніть усі обов'язкові поля.",
+    "errorVideoUpload": "Не вдалося завантажити відео: {message}",
+    "errorThumbUpload": "Не вдалося завантажити обкладинку: {message}",
+    "errorGeneric": "Під час завантаження сталася помилка."
+  },
+  "record": {
+    "button": "Записати відео",
+    "heading": "Запис екрана",
+    "close": "Закрити",
+    "recording": "Триває запис...",
+    "prompt": "Натисніть «Запис», щоб почати захоплення екрана",
+    "start": "Запис",
+    "stop": "Зупинити запис",
+    "again": "Записати знову",
+    "continue": "Перейти до завантаження"
+  },
+  "video": {
+    "transcriptTab": "транскрипт",
+    "metadataTab": "метадані",
+    "generatingTranscript": "Генеруємо транскрипт…",
+    "noTranscriptTitle": "Транскрипт недоступний",
+    "noTranscriptDescription": "Це відео не містить транскрибованого вмісту.",
+    "noAudioTitle": "Немає аудіо для транскрипції",
+    "noAudioDescription": "У цьому відео немає голосового супроводу, тому транскрипт відсутній.",
+    "metaTitle": "Назва відео",
+    "metaDescription": "Опис відео",
+    "metaTags": "Теги відео",
+    "metaId": "ID відео",
+    "metaUrl": "URL відео",
+    "jumpTo": "Перейти до {time}",
+    "searchTag": "Шукати «{tag}»"
+  },
+  "common": {
+    "public": "Публічне",
+    "private": "Приватне",
+    "guest": "Гість"
+  },
+  "browse": {
+    "publicLibrary": "Публічна бібліотека",
+    "allVideos": "Усі відео",
+    "searchPlaceholder": "Пошук за назвою або тегами...",
+    "uploadVideo": "Завантажити відео",
+    "filters": {
+      "mostViewed": "Найпопулярніші",
+      "mostRecent": "Найновіші",
+      "oldestFirst": "Спочатку старі",
+      "leastViewed": "Найменш переглянуті"
+    },
+    "emptyVideosTitle": "Відео не знайдено",
+    "emptyVideosDescription": "Спробуйте змінити запит пошуку.",
+    "emptyUserVideosTitle": "Ще немає відео",
+    "emptyUserVideosDescription": "Відео з'являться тут після завантаження."
+  },
+  "videoCard": {
+    "minutes": "{count} хв"
+  },
+  "videoDetail": {
+    "deleteVideo": "Видалити відео",
+    "deleting": "Видалення...",
+    "updating": "Оновлення...",
+    "copyLink": "Скопіювати посилання"
+  },
+  "pagination": {
+    "previous": "Назад",
+    "next": "Далі"
+  },
+  "error": {
+    "title": "Щось пішло не так",
+    "description": "Сталася неочікувана помилка. Спробуйте ще раз.",
+    "retry": "Спробувати ще раз"
+  },
+  "profile": {
+    "changeAvatar": "Змінити фото профілю",
+    "uploading": "Завантаження…",
+    "avatarInvalidType": "Будь ласка, виберіть файл зображення.",
+    "avatarTooLarge": "Зображення має бути не більше 5 МБ.",
+    "avatarError": "Не вдалося оновити фото. Спробуйте ще раз."
+  }
+}
